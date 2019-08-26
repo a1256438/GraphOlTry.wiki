@@ -1,5 +1,3 @@
-Welcome to the GraphOlTry wiki!
-
 第一步 使用docker拉資料
 
 windows
